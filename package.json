@@ -26,7 +26,7 @@
 	"devDependencies": {
 		"@companion-module/tools": "^3.2.2",
 		"@types/node": "^22.19.17",
-		"eslint": "^9.39.4",
+		"eslint": "^10.17.0",
 		"prettier": "^3.10.3",
 		"rimraf": "^6.1.5",
 		"typescript": "~6.0.3",
