@@ -21,7 +21,7 @@
 		"yarn": "^4"
 	},
 	"dependencies": {
-		"@companion-module/base": "~2.0.4"
+		"@companion-module/base": "~2.3.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^3.2.2",
